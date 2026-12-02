@@ -2,6 +2,17 @@
 
 PixelPick is a Python app that helps gaming stores decide which games to recommend to customers based on their budget, player ratings, and average playtime. By analyzing Steam game data, the app identifies affordable, highly rated games that provide good value for their price, helping customers make better purchasing decisions.
 
+
+## Live PixelPick Web App (STREAMLIT VERSION OF PIXELPICK)
+
+I also created an interactive Streamlit version of PixelPick.
+Users can choose their budget, view game recommendations,
+and compare game prices, player ratings, playtime, and discounts
+through five different analysis tabs.
+
+[Try PixelPick Here](https://pixelpick-saivallepu.streamlit.app/)
+
+
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business.
 
 ## Problem
